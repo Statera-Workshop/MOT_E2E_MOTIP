@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-mot_e2e_motip)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # MOT_E2E_MOTIP
 
 **MOTIP** - end-to-end tracking on KITTI-MOTS, trained from scratch.
